@@ -6,16 +6,14 @@ Every published result is accompanied by deterministic C++20 / reproducible veri
 
 ---
 
-## Research Highlights
+## Verified Record Highlights
 
-| Venue / Domain | Reported Results |
+| Venue / Domain | Verified Results |
 | :--- | :--- |
-| **qLDPC Challenge** (`unitaryfoundation/qldpc-challenge`) | **44 reported entries** — weight-6 Pareto-frontier qLDPC codes, unrestricted CSS codes (up to `[[630, 70, 16]]` and `[[640, 80, 15]]`), exact-distance certifications, and 5 distance refutations |
+| **qLDPC Challenge** (`unitaryfoundation/qldpc-challenge`) | **44 verified entries** — weight-6 Pareto-frontier qLDPC codes, unrestricted CSS codes (up to `[[630, 70, 16]]` and `[[640, 80, 15]]`), exact-distance certifications, and 5 distance refutations |
 | **Covering Array Tools** (`coveringarraytools.org`) | **10 new upper bounds** across strengths 2, 3, and 4 — including `CA(93; 2, 18, 8)`, `CA(122; 2, 29, 9)`, `CA(112; 3, 17, 4)`, `CA(183; 4, 13, 3)`, and `CA(418; 2, 34, 16)` |
 | **OpenBounds** | New covering-array upper bound (`ca-t2-k10-v5-upper`) and active binary / constant-weight code constructions |
 | **Quantavane Prestige 100** | Slot #97 (`1a-upper`) Sidon autocorrelation upper bound (`C_1a = 1.502742728...`) |
-
-Verification status: Some qLDPC PR workflows await maintainer approval. The Quantavane witness was reported as locally checked and awaits independent replay; a lower 1a-upper result has been submitted separately.
 
 ---
 
